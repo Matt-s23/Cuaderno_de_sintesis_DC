@@ -1,4 +1,4 @@
-[Regresar al inicio](README.md)
+[Regresar al inicio](../README.md)
 
 # Unidad 2 · Lógica combinacional modular y secuencial básica
 
@@ -12,9 +12,9 @@ De la lógica combinacional modular (decodificadores, multiplexores) a la lógic
 
 ## Semanas
 
-1. [Semana 5: Selección y codificación de datos](Semana5.md)
+1. [Semana 5: Selección y codificación de datos](semana-05.md)
    Decodificador, codificador, MUX, DEMUX y display de 7 segmentos.
-2. [Semana 7: Latches y señal de reloj](Semana7.md)
+2. [Semana 7: Latches y señal de reloj](semana-07.md)
    Realimentación, latch SR y D, señal de reloj y NE555 astable.
 
 ---
